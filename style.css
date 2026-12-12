@@ -3,7 +3,6 @@
 
 /* =========================
    GENERAL STYLES
-========================= */
 
  main
 * {
@@ -110,7 +109,6 @@ nav ul li a:hover {
 .services h2,
 .projects h2,
 .contact h2 {
-=======
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -137,7 +135,6 @@ h3 {
 
 /* =========================
    NAVIGATION
-========================= */
 
 header {
     background-color: #172554;
@@ -182,7 +179,6 @@ header {
 
 /* =========================
    ABOUT INTRODUCTION
-========================= */
 
 .about {
     padding: 80px 8%;
@@ -217,7 +213,6 @@ header {
 
 /* =========================
    TEAM MEMBERS
-========================= */
 
 .team {
     padding: 70px 8%;
@@ -366,7 +361,6 @@ footer a:hover {
 
 /* =========================
    EDUCATION
-========================= */
 
 .education {
     padding: 70px 8%;
@@ -398,7 +392,6 @@ footer a:hover {
 
 /* =========================
    SKILLS
-========================= */
 
 .skills {
     padding: 70px 8%;
@@ -439,7 +432,6 @@ footer a:hover {
 
 /* =========================
    INTERESTS
-========================= */
 
 .interests {
     padding: 70px 8%;
@@ -477,7 +469,6 @@ footer a:hover {
 
 /* =========================
    FOOTER
-========================= */
 
 .footer {
     background-color: #172554;
@@ -493,7 +484,6 @@ footer a:hover {
 
 /* =========================
    RESPONSIVE DESIGN
-========================= */
 
 @media (max-width: 768px) {
 
@@ -560,7 +550,6 @@ footer a:hover {
 
 /* =========================
    SMALL MOBILE SCREENS
-========================= */
 
 @media (max-width: 480px) {
 
